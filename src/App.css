@@ -1,0 +1,69 @@
+*{
+  box-sizing:border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.app-container{
+  width:100%;
+  height:100%;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  margin-right:900px;
+
+}
+.app-container h1{
+  font-size: 50px;
+  font-weight: 100;
+  color:teal;
+
+}
+
+.QR-img{
+  height:170px;
+  width:200px;
+  padding:6px;
+  box-shadow: 0 0 10px rgba(0,0,0,1);
+  
+}
+.input-label{
+  display:block;
+  margin-bottom: 8px;
+  color:teal;
+  font-size:15px;
+  font-weight: 500px;
+}
+
+input[type="text"],
+input[type="number"] {
+  padding: 10px;
+  width: 300px; /* fixed width */
+  margin-bottom: 20px;
+  border: 2px solid teal;
+  border-radius: 5px;
+  font-size: 16px;
+  color: #333; /* dark text color */
+  background-color: #fff;
+}
+
+button{
+  padding:15px 20px;
+  font-size:18px;
+  border:none;
+  
+  cursor:pointer;
+}
+div button{
+  margin-right:10px;
+}
+
+.generate-button{
+  background-color: teal;
+  margin-left:10px;
+
+}
+.download-button{
+  background-color: brown;
+  margin-left:10px;
+}
